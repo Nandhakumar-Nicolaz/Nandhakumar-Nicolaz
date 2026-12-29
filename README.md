@@ -1,6 +1,6 @@
 ![Nandhakumar, Python and Full Stack Developer](./banner.png)
 
-![Nandhakumar-Nicolaz • Python and Full Stack Developer • AI, Data Science and Cybersecurity](./intro.svg)
+![Nandhakumar-Nicolaz • Python and Full Stack Developer • AI, Data Science and Cybersecurity](https://raw.githubusercontent.com/Nandhakumar-Nicolaz/Nandhakumar-Nicolaz/1c5c5c29f2b20ba275ebca4b2c273c3ad03b55b3/intro.svg)
 
 ## Hi, I'm Nandhakumar 👋
 

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+<defs><linearGradient id="bg"><stop stop-color="#21152f"/><stop offset=".5" stop-color="#43245c"/><stop offset="1" stop-color="#21152f"/></linearGradient>
+<clipPath id="typing"><rect x="130" y="65" width="640" height="60"><animate attributeName="width" values="0;640;640;0" keyTimes="0;.42;.88;1" dur="5s" repeatCount="indefinite"/></rect></clipPath></defs>
+<rect width="900" height="170" rx="18" fill="url(#bg)"/>
+<g text-anchor="middle" fill="#f5eaff">
+<text x="450" y="53" font-family="Georgia,serif" font-size="38" font-weight="bold">✦ Nandhakumar-Nicolaz ✦</text>
+<text x="450" y="104" clip-path="url(#typing)" font-family="monospace" font-size="29" fill="#e9caff">Python &amp; Full Stack Developer</text>
+<text x="450" y="145" font-family="sans-serif" font-size="21" fill="#dfbaff">AI &amp; Machine Learning · Data Science · Cybersecurity</text></g></svg>

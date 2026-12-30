@@ -1,5 +1,7 @@
 <img src="./banner.png?v=38316058" width="100%" alt="Nandha Kumar — Python and Full Stack Developer">
 
+<img src="./intro.svg?v=nicolaz" width="100%" alt="Nandhakumar-Nicolaz — Python and full stack developer, MozhiPredict AI and STREET MOB Billing">
+
 ## Hi, I'm Nandhakumar 👋
 
 I build web apps with Python and JavaScript. I’m especially interested in how machine learning can help people write in Tamil and English.
@@ -21,3 +23,4 @@ Helps shop staff build a cart, record cash or UPI payments and export sales repo
 ![GitHub stats, streaks, milestone trophies and a purple snake moving across my contribution calendar](./art/activity.svg)
 
 <sub>Past year · Streaks are measured in days. Trophies mark personal milestones for public repositories, active days and my longest streak.</sub>
+

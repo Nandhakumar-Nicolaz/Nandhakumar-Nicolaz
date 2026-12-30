@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292">
 <defs><radialGradient id="bg" r="75%"><stop stop-color="#50266b"/><stop offset="1" stop-color="#1a1129"/></radialGradient>
-<clipPath id="type"><rect x="32" y="106" width="836" height="66"><animate attributeName="width" values="0;836;836;0" keyTimes="0;.38;.94;1" dur="6s" repeatCount="indefinite"/></rect></clipPath></defs>
+<clipPath id="type"><rect x="32" y="106" width="836" height="66"><animate attributeName="width" values="0;836;836;0" keyTimes="0;.38;.94;1" dur="6s" repeatCount="indefinite"/></rect></clipPath><clipPath id="handle"><rect x="155" y="10" width="590" height="78"><animate attributeName="width" values="0;590;590;0" keyTimes="0;0.08;0.985;1" dur="30s" repeatCount="indefinite"/></rect></clipPath></defs>
 <rect width="900" height="292" fill="url(#bg)" rx="22"/>
 <g fill="#f6ebff" text-anchor="middle" font-family="Verdana,sans-serif">
-<text x="450" y="73" font-family="Georgia,serif" font-weight="bold" font-size="48">Nandhakumar-Nicolaz</text>
+<text clip-path="url(#handle)" x="450" y="73" font-family="Georgia,serif" font-weight="bold" font-size="48">Nandhakumar-Nicolaz</text>
 <path stroke="#a976c8" d="M160 96H432M468 96H740"/><path fill="#e1bbff" d="M450 88l8 8-8 8-8-8Z"/>
 <g opacity="1"><animate attributeName="opacity" values="1;0;0;0;0;1" calcMode="discrete" keyTimes="0;.2;.4;.6;.8;1" dur="30s" repeatCount="indefinite"/>
 <text x="450" y="156" clip-path="url(#type)" font-family="monospace" font-size="39" font-weight="bold" fill="#ebc4ff">Python &amp; Full Stack Developer</text>

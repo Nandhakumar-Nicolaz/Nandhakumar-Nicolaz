@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Nandhakumar-Nicolaz/Nandhakumar-Nicolaz/b8d9746d46cb9755881ad8e5680da491f3d0afdc/banner.png" width="100%" alt="Nandha Kumar — Python and Full Stack Developer">
+<img src="./banner.png?v=38316058" width="100%" alt="Nandha Kumar — Python and Full Stack Developer">
 
 ## Hi, I'm Nandhakumar 👋
 
